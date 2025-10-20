@@ -1,0 +1,534 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 20px 24px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+}
+
+.brand {
+  font-weight: 700;
+
+  font-size: 20px;
+
+  color: #fff;
+}
+
+.nav {
+  display: flex;
+
+  gap: 24px;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.9);
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+  transition: color 0.3s;
+}
+
+.main {
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 40px 24px;
+
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  width: 100%;
+}
+
+/* New valid CSS converted from the previous JS-style object */
+
+.hero {
+  text-align: center;
+
+  padding: 60px 24px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: 48px;
+
+  margin: 0 0 16px;
+
+  font-weight: 800;
+
+  background: linear-gradient(45deg, #fff, #f0f9ff);
+
+  -webkit-background-clip: text;
+
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  color: transparent;
+}
+
+.subtitle {
+  font-size: 18px;
+
+  margin: 0 0 32px;
+
+  opacity: 0.9;
+
+  max-width: 600px;
+
+  margin-left: auto;
+
+  margin-right: auto;
+}
+
+.controls {
+  display: flex;
+
+  gap: 12px;
+
+  justify-content: center;
+
+  margin-bottom: 20px;
+}
+
+.button {
+  padding: 12px 16px;
+
+  border-radius: 12px;
+
+  border: 2px solid rgba(255, 255, 255, 0.3);
+
+  background: rgba(255, 255, 255, 0.1);
+
+  color: #fff;
+
+  cursor: pointer;
+
+  min-width: 50px;
+
+  font-size: 16px;
+
+  transition: all 0.2s;
+}
+
+.buttonPrimary {
+  padding: 12px 24px;
+
+  border-radius: 12px;
+
+  border: 2px solid #fff;
+
+  background: #fff;
+
+  color: #667eea;
+
+  cursor: pointer;
+
+  min-width: 140px;
+
+  font-weight: 700;
+
+  font-size: 16px;
+
+  transition: all 0.2s;
+}
+
+.nowPlaying {
+  margin-top: 16px;
+
+  padding: 12px 20px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border-radius: 10px;
+
+  display: inline-block;
+}
+
+.nowPlayingLabel {
+  opacity: 0.8;
+
+  margin-right: 8px;
+}
+
+.nowPlayingTitle {
+  font-weight: 600;
+}
+
+.cta {
+  margin-top: 32px;
+
+  display: flex;
+
+  gap: 16px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+}
+
+.ctaButton {
+  padding: 16px 32px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background: #fff;
+
+  color: #667eea;
+
+  font-weight: 700;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: transform 0.2s;
+}
+
+.ctaSecondary {
+  padding: 16px 32px;
+
+  border-radius: 12px;
+
+  border: 2px solid rgba(255, 255, 255, 0.5);
+
+  background: transparent;
+
+  color: #fff;
+
+  font-weight: 600;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: all 0.2s;
+}
+
+.features {
+  margin-bottom: 60px;
+}
+
+.sectionTitle {
+  font-size: 32px;
+
+  margin: 0 0 20px;
+
+  text-align: center;
+
+  font-weight: 700;
+}
+
+.featureGrid {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+
+  display: grid;
+
+  gap: 20px;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  transition: transform 0.2s;
+}
+
+.cardIcon {
+  font-size: 32px;
+
+  margin-bottom: 12px;
+}
+
+.cardTitle {
+  margin: 0 0 8px;
+
+  font-weight: 700;
+
+  font-size: 18px;
+}
+
+.cardText {
+  margin: 0;
+
+  opacity: 0.9;
+
+  line-height: 1.5;
+}
+
+.library {
+  margin-bottom: 60px;
+}
+
+.librarySubtitle {
+  text-align: center;
+
+  opacity: 0.8;
+
+  margin-bottom: 24px;
+
+  font-size: 16px;
+}
+
+.list {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+
+  display: grid;
+
+  gap: 12px;
+
+  max-width: 600px;
+
+  margin-left: auto;
+
+  margin-right: auto;
+}
+
+.listItem {
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.listItemActive {
+  border-color: #fff;
+
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.trackButton {
+  width: 100%;
+
+  text-align: left;
+
+  background: transparent;
+
+  border: none;
+
+  padding: 16px 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  cursor: pointer;
+
+  color: #fff;
+}
+
+.trackInfo {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.trackName {
+  font-weight: 600;
+
+  font-size: 16px;
+}
+
+.trackArtist {
+  opacity: 0.7;
+
+  font-size: 14px;
+}
+
+.badge {
+  font-size: 12px;
+
+  padding: 4px 12px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.2);
+
+  color: #fff;
+
+  font-weight: 600;
+}
+
+.empty {
+  color: rgba(255, 255, 255, 0.7);
+
+  padding: 20px 0;
+
+  text-align: center;
+}
+
+.about {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.aboutText {
+  max-width: 600px;
+
+  margin: 0 auto 40px;
+
+  opacity: 0.9;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+
+  gap: 40px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 32px;
+
+  font-weight: 800;
+
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  opacity: 0.8;
+
+  font-size: 14px;
+}
+
+.footer {
+  padding: 40px 24px 20px;
+
+  background: rgba(0, 0, 0, 0.2);
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerContent {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+
+  max-width: 1100px;
+
+  margin-left: auto;
+
+  margin-right: auto;
+}
+
+.footerBrand {
+  font-weight: 700;
+
+  font-size: 18px;
+}
+
+.footerLinks {
+  display: flex;
+
+  gap: 20px;
+}
+
+.footerLink {
+  color: rgba(255, 255, 255, 0.8);
+
+  text-decoration: none;
+
+  font-size: 14px;
+}
+
+.copyright {
+  display: block;
+
+  text-align: center;
+
+  opacity: 0.6;
+}
